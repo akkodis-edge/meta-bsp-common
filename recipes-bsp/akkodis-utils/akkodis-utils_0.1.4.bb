@@ -2,7 +2,7 @@ DESCRIPTION = "Akkodis Edge utilities"
 LICENSE = "MIT"
 LIC_FILES_CHKSUM = "file://LICENSE;md5=a51e1b434b80ddca042429bbbc5264d9"
 
-SRCREV ?= "e02326ecc724260fa52eb9f69809308ad40c39b3"
+SRCREV ?= "bb1dab38d78db12a13d9dbeca335a967464af04c"
 SRC_URI = "git://git@github.com/akkodis-edge/akkodis-utils.git;protocol=https;branch=main"
 
 inherit systemd python3-dir
